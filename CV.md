@@ -10,17 +10,17 @@ ProgMap: https://progmap.vercel.app/
 
 ## Professional Summary
 
-Computer Science postgraduate and backend-oriented software developer in development, with 17 years of professional experience in Education Management Information Systems (EMIS), including administration of a state-wide education database and participation in EMIS implementation planning and institutionalisation. Founder of ProgMap, where I am developing a connected programme information model grounded in knowledge graphs, linked data, CTDL and Schema.org. My technical development focus includes Python, REST API design, FastAPI, structured and graph-oriented data modelling, and backend services, supported by working knowledge of React and TypeScript.
+Computer Science postgraduate and Full Stack Software Developer, with 17 years of professional experience in Education Management Information Systems (EMIS), including administration of a state-wide education database and participation in EMIS implementation planning and institutionalisation. Founder of ProgMap, where I am developing a connected programme information model grounded in knowledge graphs, linked data, CTDL and Schema.org. I am developing practical full-stack application development capabilities, with a technical focus on Python, REST API design and development, FastAPI, React, TypeScript, and structured and graph-oriented data modelling.
 
 ## Technical Skills
 
-- **Backend development focus:** Python (intermediate; currently developing), REST API design and development, FastAPI
+- **Backend development:** Python (intermediate; currently developing), REST API design and development, FastAPI
+- **Frontend development:** React, TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS, Vite
 - **Data modelling and storage:** NoSQL concepts, knowledge graphs, graph-oriented data modelling, RDF, linked data
 - **Semantic technologies and interoperability:** CTDL, Schema.org, JSON-LD, Turtle, SHACL specification/scaffold development, semantic application profiles
-- **Frontend development (supporting):** React, TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS, Vite
 - **Developer tools and deployment:** Git, GitHub, Vercel
 
-*Backend frameworks, API development and NoSQL/graph data technologies are stated as current development areas; the live ProgMap demonstration does not yet expose production backend services.*
+*Backend frameworks, API development and NoSQL/graph data technologies are current development areas. The live ProgMap demonstration is a frontend application and does not yet expose production backend services.*
 
 ## Professional Experience
 
