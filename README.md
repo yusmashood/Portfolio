@@ -1,50 +1,32 @@
-# Personal Portfolio — Yusuf Mashood Abiodun
+# Yusuf Mashood Abiodun — Professional Portfolio
 
-A responsive personal portfolio website presenting my work in knowledge graphs, linked data, credential transparency, education data infrastructure and software development.
+A responsive, single-page professional portfolio built with HTML5, CSS3 and vanilla JavaScript. The site presents work across education technology, knowledge graphs, linked data, credential transparency and software development.
 
-## Live site
+## Portfolio highlights
+- **Education:** MSc in Computer Science (2013)
+- **Fellowship:** Learn2Earn Talent Nation Fellowship Programme — ongoing, started February 2026
+- **Professional memberships:** CTDL Advisory Group and Trust Advisory
+- **Professional experience:** Education Management Information Systems
+- **Flagship initiative:** ProgMap — a discovery and comparison platform connecting educational programmes with qualifications, skills, occupations and paid external experiential learning opportunities
+- **Projects:** ProgMap frontend demo, application profile, SHACL validation scaffold, and related research initiatives
 
-Once GitHub Pages is enabled, the website will be available at:
+## Contact
+**Email:** [abiodunyusufmashood@gmail.com](mailto:abiodunyusufmashood@gmail.com)
 
-`https://yusmashood.github.io/Portfolio/`
-
-## Built with
-
-- HTML5
-- CSS3
-- Vanilla JavaScript
-- Google Fonts (Manrope and DM Sans)
-
-No build tools or package installation are required.
+**GitHub:** [github.com/yusmashood](https://github.com/yusmashood)
 
 ## Run locally
+Open `index.html` in a modern web browser. No build tools or package installation are required.
 
-Open `index.html` in a web browser.
-
-## Publish with GitHub Pages
-
+## Deploy with GitHub Pages
 1. Open the repository **Settings**.
 2. Select **Pages** from the sidebar.
 3. Under **Build and deployment**, choose **Deploy from a branch**.
-4. Select the `main` branch and `/(root)` folder.
-5. Save and wait for GitHub Pages to publish the site.
+4. Select the `main` branch and `/(root)` folder, then save.
+5. GitHub will display the published site URL in the Pages settings.
 
-## Portfolio sections
+## Technology
+HTML5 · CSS3 · Vanilla JavaScript · Google Fonts (Manrope and DM Sans)
 
-- Introduction and professional headline
-- About and professional focus
-- Projects and research
-- Skills, technologies and standards
-- Experience and professional engagement
-- Education
-- Contact
-
-## Notes
-
-Project descriptions distinguish active development, draft specifications, research initiatives and learning projects. The ProgMap Application Profile is a draft, and the ProgMap SHACL repository currently contains a generation scaffold rather than production-ready validation shapes.
-
-Some profile details such as a full employment chronology, exact degree dates, public email address, LinkedIn URL and downloadable CV have not yet been added. These can be incorporated when the verified information and assets are available.
-
-## Repository
-
-[github.com/yusmashood/Portfolio](https://github.com/yusmashood/Portfolio)
+## Project status notes
+ProgMap is under development. Its frontend demo, application profile and SHACL validation scaffold are distinct work products at different stages; the profile and validation artefacts should not be interpreted as an approved production specification.
