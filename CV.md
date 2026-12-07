@@ -12,15 +12,35 @@ ProgMap: https://progmap.vercel.app/
 
 Computer Science postgraduate and Full Stack Software Developer, with 17 years of professional experience in Education Management Information Systems (EMIS), including administration of a state-wide education database and participation in EMIS implementation planning and institutionalisation. Founder of ProgMap, where I am developing a connected programme information model grounded in knowledge graphs, linked data, CTDL and Schema.org. I am developing practical full-stack application development capabilities, with a technical focus on Python, REST API design and development, FastAPI, React, TypeScript, and structured and graph-oriented data modelling.
 
-## Technical Skills
+## Technical and Domain Skills
 
-- **Backend development:** Python (intermediate; currently developing), REST API design and development, FastAPI
-- **Frontend development:** React, TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS, Vite
-- **Data modelling and storage:** NoSQL concepts, knowledge graphs, graph-oriented data modelling, RDF, linked data
-- **Semantic technologies and interoperability:** CTDL, Schema.org, JSON-LD, Turtle, SHACL specification/scaffold development, semantic application profiles
-- **Developer tools and deployment:** Git, GitHub, Vercel
+### 1. Full-Stack Software Development
+- **Backend and APIs:** Python (intermediate; currently developing), REST API design and development, FastAPI
+- **Frontend:** React, TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS, Vite
+- **Development tools:** Git, GitHub, Vercel
 
-*Backend frameworks, API development and NoSQL/graph data technologies are current development areas. The live ProgMap demonstration is a frontend application and does not yet expose production backend services.*
+### 2. Knowledge Graphs and Semantic Technologies
+- Knowledge graphs and graph-oriented data modelling
+- Linked data, RDF, JSON-LD and Turtle
+- Semantic Web technologies and semantic application profiles
+- SHACL specification and validation-shape scaffold development
+- CTDL and Schema.org
+
+### 3. Experiential Learning and High-Impact Practices
+- High-Impact Educational Practices (HIPs)
+- Experiential learning modelling and representation
+- Work-based learning and internship programmes
+- Service learning, undergraduate research and capstone projects
+- Experiential learning opportunities, relationships and learning outcomes
+
+### 4. Education Data and Credential Interoperability
+- Education Management Information Systems (EMIS)
+- Education data management and institutional information systems
+- Credential transparency and credential data modelling
+- Qualifications and educational programme data
+- Data interoperability: CTDL, CTDL-ASN, QData, ACQF-QCP and European Learning Model (ELM)
+
+*Backend frameworks, API development and NoSQL/graph data implementation are current development areas. The live ProgMap demonstration is a frontend application and does not yet expose production backend services. Experiential learning and HIPs are represented here as domain knowledge and modelling interests; this does not imply responsibility for delivering or assessing these programmes.*
 
 ## Professional Experience
 
@@ -81,7 +101,7 @@ Full Stack Software Developer track.
 
 ## Professional Memberships
 
-- CTDL Advisory Group — Member
+- CTDL Advisory Group — Member; recognised as Modelling Expert on High-Impact Experiential Learning Practices
 - Trust Advisory — Member
 
 ## Professional Interests
