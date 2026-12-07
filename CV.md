@@ -10,15 +10,17 @@ ProgMap: https://progmap.vercel.app/
 
 ## Professional Summary
 
-Computer Science postgraduate and developing Full Stack Software Developer with 17 years of professional experience in Education Management Information Systems (EMIS), including EMIS implementation planning and institutionalisation, and administration of a state-wide database covering public basic education schools. Founder of ProgMap, a discovery and comparison platform for educational programmes and paid external experiential learning opportunities. Building a React and TypeScript frontend and a connected programme knowledge-graph foundation using CTDL and Schema.org. Experienced in education data management, semantic modelling, technical specification development and credential transparency.
+Computer Science postgraduate and backend-oriented software developer in development, with 17 years of professional experience in Education Management Information Systems (EMIS), including administration of a state-wide education database and participation in EMIS implementation planning and institutionalisation. Founder of ProgMap, where I am developing a connected programme information model grounded in knowledge graphs, linked data, CTDL and Schema.org. My technical development focus includes Python, REST API design, FastAPI, structured and graph-oriented data modelling, and backend services, supported by working knowledge of React and TypeScript.
 
 ## Technical Skills
 
-- **Frontend development:** React, TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS, Vite, responsive interfaces
-- **Semantic technologies:** Knowledge graphs, RDF, Turtle, JSON-LD, linked data, Schema.org, CTDL
-- **Validation and interoperability:** SHACL specification/scaffold development, application profiles, structured data modelling
-- **Tools and platforms:** Git, GitHub, Vercel
-- **Programming development:** Python fundamentals (beginner; currently developing)
+- **Backend development focus:** Python (intermediate; currently developing), REST API design and development, FastAPI
+- **Data modelling and storage:** NoSQL concepts, knowledge graphs, graph-oriented data modelling, RDF, linked data
+- **Semantic technologies and interoperability:** CTDL, Schema.org, JSON-LD, Turtle, SHACL specification/scaffold development, semantic application profiles
+- **Frontend development (supporting):** React, TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS, Vite
+- **Developer tools and deployment:** Git, GitHub, Vercel
+
+*Backend frameworks, API development and NoSQL/graph data technologies are stated as current development areas; the live ProgMap demonstration does not yet expose production backend services.*
 
 ## Professional Experience
 
